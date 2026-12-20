@@ -27,8 +27,7 @@ isLoop: while isRunning {
     case "2":
         showStudentInfo()
     case "3":
-        break isLoop
-        //isRunning = false
+        isRunning = false
     default:
         print("❌ Invalid option. Please try again")
     }
